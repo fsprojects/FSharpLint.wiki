@@ -1,4 +1,4 @@
-FSharpLint is a lint tool for F#. 
+FSharpLint is a lint tool for F#. It can be ran either as a Visual Studio extension or as a console application.
 
 > The term [lint] is now applied generically to tools that flag suspicious usage in software written in any computer language - [_Wikipedia_](http://en.wikipedia.org/wiki/Lint_(software))
 
