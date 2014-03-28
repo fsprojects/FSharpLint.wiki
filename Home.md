@@ -8,7 +8,7 @@ Rules belong to an analyser which essentially is a collection of related rules.
 
 ###Wiki Index
 
-* [Visual Studio Extension]()
-* [Console Application]()
-* [Configuration]()
-* [Analysers]()
+* [Visual Studio Extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension)
+* [Console Application](https://github.com/duckmatt/FSharpLint/wiki/Console-Application)
+* [Configuration](https://github.com/duckmatt/FSharpLint/wiki/Configuration)
+* [Analysers](https://github.com/duckmatt/FSharpLint/wiki/Analysers)
