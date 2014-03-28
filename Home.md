@@ -1,11 +1,3 @@
-###What is FSharpLint?
+FSharpLint is a F# lint tool.
 
-####Console application
-
-#####Visual Studio Extension
-
-####How to Configure
-
-####Analysers
-
-####Inspiration
+> The term [lint] is now applied generically to tools that flag suspicious usage in software written in any computer language - [_Wikipedia_](http://en.wikipedia.org/wiki/Lint_(software))
