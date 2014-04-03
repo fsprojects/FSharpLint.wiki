@@ -1,45 +1,45 @@
-FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores
-FSharpLint.NameConventions.InterfaceNamesMustBeginWithI
-FSharpLint.NameConventions.ExceptionNamesMustEndWithException
-FSharpLint.NameConventions.TypeNamesMustBePascalCase
-FSharpLint.NameConventions.RecordFieldNamesMustBePascalCase
-FSharpLint.NameConventions.EnumCasesMustBePascalCase
-FSharpLint.NameConventions.ModuleNamesMustBePascalCase
-FSharpLint.NameConventions.LiteralNamesMustBePascalCase
-FSharpLint.NameConventions.NamespaceNamesMustBePascalCase
-FSharpLint.NameConventions.MemberNamesMustBePascalCase
-FSharpLint.NameConventions.ParameterMustBeCamelCase
-FSharpLint.NameConventions.PublicValuesPascalOrCamelCase
-FSharpLint.NameConventions.NonPublicValuesCamelCase
+`FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores`
+`FSharpLint.NameConventions.InterfaceNamesMustBeginWithI`
+`FSharpLint.NameConventions.ExceptionNamesMustEndWithException`
+`FSharpLint.NameConventions.TypeNamesMustBePascalCase`
+`FSharpLint.NameConventions.RecordFieldNamesMustBePascalCase`
+`FSharpLint.NameConventions.EnumCasesMustBePascalCase`
+`FSharpLint.NameConventions.ModuleNamesMustBePascalCase`
+`FSharpLint.NameConventions.LiteralNamesMustBePascalCase`
+`FSharpLint.NameConventions.NamespaceNamesMustBePascalCase`
+`FSharpLint.NameConventions.MemberNamesMustBePascalCase`
+`FSharpLint.NameConventions.ParameterMustBeCamelCase`
+`FSharpLint.NameConventions.PublicValuesPascalOrCamelCase`
+`FSharpLint.NameConventions.NonPublicValuesCamelCase`
 
-FSharpLint.SourceLength.MaxLinesInFunction
-FSharpLint.SourceLength.MaxLinesInLambdaFunction
-FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction
-FSharpLint.SourceLength.MaxLinesInValue
-FSharpLint.SourceLength.MaxLinesInConstructor
-FSharpLint.SourceLength.MaxLinesInMember
-FSharpLint.SourceLength.MaxLinesInProperty
-FSharpLint.SourceLength.MaxLinesInClass
-FSharpLint.SourceLength.MaxLinesInEnum
-FSharpLint.SourceLength.MaxLinesInUnion
-FSharpLint.SourceLength.MaxLinesInRecord
-FSharpLint.SourceLength.MaxLinesInModule
+`FSharpLint.SourceLength.MaxLinesInFunction`
+`FSharpLint.SourceLength.MaxLinesInLambdaFunction`
+`FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction`
+`FSharpLint.SourceLength.MaxLinesInValue`
+`FSharpLint.SourceLength.MaxLinesInConstructor`
+`FSharpLint.SourceLength.MaxLinesInMember`
+`FSharpLint.SourceLength.MaxLinesInProperty`
+`FSharpLint.SourceLength.MaxLinesInClass`
+`FSharpLint.SourceLength.MaxLinesInEnum`
+`FSharpLint.SourceLength.MaxLinesInUnion`
+`FSharpLint.SourceLength.MaxLinesInRecord`
+`FSharpLint.SourceLength.MaxLinesInModule`
 
-FSharpLint.Typography.MaxLinesInFile
-FSharpLint.Typography.MaxCharactersOnLine
-FSharpLint.Typography.NoTabCharacters
-FSharpLint.Typography.TrailingNewLineInFile
-FSharpLint.Typography.TrailingWhitespaceOnLine
+`FSharpLint.Typography.MaxLinesInFile`
+`FSharpLint.Typography.MaxCharactersOnLine`
+`FSharpLint.Typography.NoTabCharacters`
+`FSharpLint.Typography.TrailingNewLineInFile`
+`FSharpLint.Typography.TrailingWhitespaceOnLine`
 
-FSharpLint.NestedStatements
+`FSharpLint.NestedStatements`
 
-FSharpLint.NumberOfItems.MaxNumberOfFunctionParameters
-FSharpLint.NumberOfItems.MaxNumberOfMembers
-FSharpLint.NumberOfItems.MaxNumberOfItemsInTuple
-FSharpLint.NumberOfItems.MaxNumberOfBooleanOperatorsInCondition
+`FSharpLint.NumberOfItems.MaxNumberOfFunctionParameters`
+`FSharpLint.NumberOfItems.MaxNumberOfMembers`
+`FSharpLint.NumberOfItems.MaxNumberOfItemsInTuple`
+`FSharpLint.NumberOfItems.MaxNumberOfBooleanOperatorsInCondition`
 
-FSharpLint.FavourIgnoreOverLetWild
+`FSharpLint.FavourIgnoreOverLetWild`
 
-FSharpLint.FunctionReimplementation
+`FSharpLint.FunctionReimplementation`
 
-FSharpLint.XmlDocumentationExceptionDefinitionHeader
+`FSharpLint.XmlDocumentationExceptionDefinitionHeader`
