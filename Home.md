@@ -11,7 +11,7 @@ The tool can be run from either the command line or inside of Visual Studio 2012
 * [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
 * [Using the Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
 
-Information on building the applications can be found in the project's [README](https://github.com/duckmatt/FSharpLint).
+Information on building the applications can be found in the project's [README](https://github.com/duckmatt/FSharpLint/blob/master/README.md).
 
 ####Analysers and Rules
 
