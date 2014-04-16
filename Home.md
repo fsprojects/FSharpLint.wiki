@@ -10,7 +10,25 @@ Analysers are essentially a collection of related rules, the reason for the need
 
 ####Configuration Files
 
-Configuration of the tool is done using xml with a purposely very similar structure to [StyleCop](http://stylecop.codeplex.com/). A single xml file containing all rules is [included inside of the software](https://github.com/duckmatt/FSharpLint/blob/master/src/FSharpLint.Framework/DefaultConfiguration.FSharpLint), these rules can then be overridden by creating new files in the directories of projects to be analysed (should be in the same directory as the .fsproj files).
+Configuration of the tool is done using xml with a purposely very similar structure to [StyleCop](http://stylecop.codeplex.com/). A single xml file containing the default configuration for all rules is [included inside of the software](https://github.com/duckmatt/FSharpLint/blob/master/src/FSharpLint.Framework/DefaultConfiguration.FSharpLint), these rules can then be overridden by creating new files in the directories of projects to be analysed (should be in the same directory as the .fsproj files). The rules are overridden by redefining any properties of an analyser/rule that you want to override, for example if you wanted to turn off the function reimplmentation analyser which has the default configuration of:
+
+    <Analyser AnalyserId="FSharpLint.FunctionReimplementation">
+      <Rules />
+      <AnalyserSettings>
+        <Property name="Enabled">True</Property>
+      </AnalyserSettings>
+    </Analyser>
+
+To override to turn off you'd set enabled to false in your own configuration file as follows:
+
+    <Analyser AnalyserId="FSharpLint.FunctionReimplementation">
+      <Rules />
+      <AnalyserSettings>
+        <Property name="Enabled">False</Property>
+      </AnalyserSettings>
+    </Analyser>
+
+For more information on configuration files see [here](https://github.com/duckmatt/FSharpLint/wiki/Configuration).
 
 ###Wiki Index
 
