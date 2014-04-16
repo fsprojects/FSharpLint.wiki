@@ -158,18 +158,148 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 _Configuration identifier_: `FSharpLint.SourceLength`
 
-    FSharpLint.SourceLength.MaxLinesInFunction
-    FSharpLint.SourceLength.MaxLinesInLambdaFunction
-    FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction
-    FSharpLint.SourceLength.MaxLinesInValue
-    FSharpLint.SourceLength.MaxLinesInConstructor
-    FSharpLint.SourceLength.MaxLinesInMember
-    FSharpLint.SourceLength.MaxLinesInProperty
-    FSharpLint.SourceLength.MaxLinesInClass
-    FSharpLint.SourceLength.MaxLinesInEnum
-    FSharpLint.SourceLength.MaxLinesInUnion
-    FSharpLint.SourceLength.MaxLinesInRecord
-    FSharpLint.SourceLength.MaxLinesInModule
+####Max Lines In Function Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInFunction`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Lambda Function Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInLambdaFunction`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Match Lambda Function Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Value Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInValue`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Constructor Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInConstructor`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Member Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInMember`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Property Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInProperty`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Class Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInClass`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Enum Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInEnum`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Union Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInUnion`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Record Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInRecord`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+***
+
+####Max Lines In Module Rule
+
+_Configuration identifier_: `FSharpLint.SourceLength.MaxLinesInModule`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
 
 ###Typography Analyser
 
