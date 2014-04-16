@@ -8,8 +8,8 @@ Using a `.fsproj` (F# project) file the tool will analyse all of the F# implemen
 
 The tool can be run from either the command line or inside of Visual Studio 2012. 
 
-* [The command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
-* [The Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
+* [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
+* [Using the Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
 
 ####Analysers and Rules
 
