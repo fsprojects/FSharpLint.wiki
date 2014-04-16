@@ -150,6 +150,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 #####How To Fix
 
+###Source Length Analyser
+
     FSharpLint.SourceLength.MaxLinesInFunction
     FSharpLint.SourceLength.MaxLinesInLambdaFunction
     FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction
@@ -163,21 +165,33 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
     FSharpLint.SourceLength.MaxLinesInRecord
     FSharpLint.SourceLength.MaxLinesInModule
 
+###Typography Analyser
+
     FSharpLint.Typography.MaxLinesInFile
     FSharpLint.Typography.MaxCharactersOnLine
     FSharpLint.Typography.NoTabCharacters
     FSharpLint.Typography.TrailingNewLineInFile
     FSharpLint.Typography.TrailingWhitespaceOnLine
 
+###Nested Statements Analyser
+
     FSharpLint.NestedStatements
+
+###Number Of Items Analyser
 
     FSharpLint.NumberOfItems.MaxNumberOfFunctionParameters
     FSharpLint.NumberOfItems.MaxNumberOfMembers
     FSharpLint.NumberOfItems.MaxNumberOfItemsInTuple
     FSharpLint.NumberOfItems.MaxNumberOfBooleanOperatorsInCondition
 
+###Favour Ignore Over Let Wild Analyser
+
     FSharpLint.FavourIgnoreOverLetWild
+
+###Function Reimplementation Analyser
 
     FSharpLint.FunctionReimplementation
 
-    FSharpLint.XmlDocumentationExceptionDefinitionHeader
+###Xml Documentation Analyser
+
+    FSharpLint.XmlDocumentation.ExceptionDefinitionHeader
