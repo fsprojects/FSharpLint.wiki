@@ -120,6 +120,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.MemberNamesMustBePascalC
 
 #####How To Fix
 
+***
+
 ####Parameter Must Be Camel Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.ParameterMustBeCamelCase`
