@@ -1,6 +1,14 @@
 ###Name Conventions Analyser    
 
-####IdentifiersMustNotContainUnderscores Rules
+####Identifiers Must Not Contain Underscores Rule
+
+_Configuration identifier: _ `FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
 
     FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores
 
