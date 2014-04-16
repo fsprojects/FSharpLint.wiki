@@ -10,6 +10,7 @@ _Configuration identifier_: `FSharpLint.NameConventions.IdentifiersMustNotContai
 
 #####How To Fix
 
+***
 
 ####Interface Names Must Begin With I Rule
 
@@ -21,6 +22,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.InterfaceNamesMustBeginW
 
 #####How To Fix
 
+***
+
 ####Exception Names Must End With Exception Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.ExceptionNamesMustEndWithException`
@@ -30,6 +33,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.ExceptionNamesMustEndWit
 #####Rationale
 
 #####How To Fix
+
+***
 
 ####Type Names Must Be Pascal Case Rule
 
@@ -41,6 +46,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.TypeNamesMustBePascalCas
 
 #####How To Fix
 
+***
+
 ####Record Field Names Must Be Pascal Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.RecordFieldNamesMustBePascalCase`
@@ -50,6 +57,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.RecordFieldNamesMustBePa
 #####Rationale
 
 #####How To Fix
+
+***
 
 ####Enum Cases Must Be Pascal Case Rule
 
@@ -61,6 +70,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.EnumCasesMustBePascalCas
 
 #####How To Fix
 
+***
+
 ####Module Names Must Be Pascal Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.ModuleNamesMustBePascalCase`
@@ -70,6 +81,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.ModuleNamesMustBePascalC
 #####Rationale
 
 #####How To Fix
+
+***
 
 ####Literal Names Must Be Pascal Case Rule
 
@@ -91,6 +104,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.NamespaceNamesMustBePasc
 
 #####How To Fix
 
+***
+
 ####Member Names Must Be Pascal Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.MemberNamesMustBePascalCase`
@@ -111,6 +126,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.ParameterMustBeCamelCase
 
 #####How To Fix
 
+***
+
 ####Public Values Pascal Or Camel Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.PublicValuesPascalOrCamelCase`
@@ -120,6 +137,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.PublicValuesPascalOrCame
 #####Rationale
 
 #####How To Fix
+
+***
 
 ####Non Public Values Camel Case Rule
 
