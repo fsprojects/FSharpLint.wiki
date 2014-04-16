@@ -11,6 +11,8 @@ The tool can be run from either the command line or inside of Visual Studio 2012
 * [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
 * [Using the Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
 
+Information on building the applications can be found in the project's [README](https://github.com/duckmatt/FSharpLint).
+
 ####Analysers and Rules
 
 Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of their rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
