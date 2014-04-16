@@ -8,6 +8,10 @@ Using a `.fsproj` (F# project) file the tool will analyse all of the F# implemen
 
 Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of their rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
 
+####Configuration Files
+
+Configuration of the tool is done using xml with a purposely very similar structure to [StyleCop](http://stylecop.codeplex.com/). A single xml file containing all rules is [included inside of the software](https://github.com/duckmatt/FSharpLint/blob/master/src/FSharpLint.Framework/DefaultConfiguration.FSharpLint), these rules can then be overridden by creating new files in the directories of projects to be analysed (should be in the same directory as the .fsproj files).
+
 ###Wiki Index
 
 * [Visual Studio Extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension)
