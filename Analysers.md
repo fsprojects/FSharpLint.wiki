@@ -156,6 +156,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 ###Source Length Analyser
 
+_Configuration identifier_: `FSharpLint.SourceLength`
+
     FSharpLint.SourceLength.MaxLinesInFunction
     FSharpLint.SourceLength.MaxLinesInLambdaFunction
     FSharpLint.SourceLength.MaxLinesInMatchLambdaFunction
@@ -171,6 +173,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 ###Typography Analyser
 
+_Configuration identifier_: `FSharpLint.Typography`
+
     FSharpLint.Typography.MaxLinesInFile
     FSharpLint.Typography.MaxCharactersOnLine
     FSharpLint.Typography.NoTabCharacters
@@ -179,9 +183,11 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 ###Nested Statements Analyser
 
-    FSharpLint.NestedStatements
+_Configuration identifier_: `FSharpLint.NestedStatements`
 
 ###Number Of Items Analyser
+
+_Configuration identifier_: `FSharpLint.NumberOfItems`
 
     FSharpLint.NumberOfItems.MaxNumberOfFunctionParameters
     FSharpLint.NumberOfItems.MaxNumberOfMembers
@@ -190,12 +196,22 @@ _Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase
 
 ###Favour Ignore Over Let Wild Analyser
 
-    FSharpLint.FavourIgnoreOverLetWild
+_Configuration identifier_: `FSharpLint.FavourIgnoreOverLetWild`
 
 ###Function Reimplementation Analyser
 
-    FSharpLint.FunctionReimplementation
+_Configuration identifier_: `FSharpLint.FunctionReimplementation`
 
 ###Xml Documentation Analyser
 
-    FSharpLint.XmlDocumentation.ExceptionDefinitionHeader
+_Configuration identifier_: `FSharpLint.XmlDocumentation`
+
+####Exception Definition Header Rule
+
+_Configuration identifier_: `FSharpLint.XmlDocumentation.ExceptionDefinitionHeader`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
