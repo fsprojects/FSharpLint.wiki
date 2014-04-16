@@ -6,7 +6,7 @@ Using a `.fsproj` (F# project) file the tool will analyse all of the F# implemen
 
 ####Analysers and Rules
 
-Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of theirs rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
+Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of their rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
 
 ###Wiki Index
 
