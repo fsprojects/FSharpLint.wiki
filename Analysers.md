@@ -2,7 +2,7 @@
 
 ####Identifiers Must Not Contain Underscores Rule
 
-_Configuration identifier: _ `FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores`
+_Configuration identifier_: `FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores`
 
 #####Cause
 
