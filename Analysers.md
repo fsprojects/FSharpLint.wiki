@@ -1,5 +1,7 @@
 ###Name Conventions Analyser    
 
+_Configuration identifier_: `FSharpLint.NameConventions`
+
 ####Identifiers Must Not Contain Underscores Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores`
