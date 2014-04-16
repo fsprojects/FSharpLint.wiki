@@ -4,7 +4,7 @@ FSharpLint is a lint tool for F#. It can be ran either as a Visual Studio extens
 
 Using a `.fsproj` (F# project) file the tool will analyse all of the F# implementation files in a project looking for code that breaks a set of rules governing the style of the code. Examples of rules: lambda functions must be less than 6 lines long, class member identifiers must be PascalCase. 
 
-####Analysers
+####Analysers and Rules
 
 Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of theirs rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
 
