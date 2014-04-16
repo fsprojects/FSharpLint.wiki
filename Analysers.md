@@ -10,20 +10,126 @@ _Configuration identifier_: `FSharpLint.NameConventions.IdentifiersMustNotContai
 
 #####How To Fix
 
-    FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores
 
-    FSharpLint.NameConventions.InterfaceNamesMustBeginWithI
-    FSharpLint.NameConventions.ExceptionNamesMustEndWithException
-    FSharpLint.NameConventions.TypeNamesMustBePascalCase
-    FSharpLint.NameConventions.RecordFieldNamesMustBePascalCase
-    FSharpLint.NameConventions.EnumCasesMustBePascalCase
-    FSharpLint.NameConventions.ModuleNamesMustBePascalCase
-    FSharpLint.NameConventions.LiteralNamesMustBePascalCase
-    FSharpLint.NameConventions.NamespaceNamesMustBePascalCase
-    FSharpLint.NameConventions.MemberNamesMustBePascalCase
-    FSharpLint.NameConventions.ParameterMustBeCamelCase
-    FSharpLint.NameConventions.PublicValuesPascalOrCamelCase
-    FSharpLint.NameConventions.NonPublicValuesCamelCase
+####Interface Names Must Begin With I Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.InterfaceNamesMustBeginWithI`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Exception Names Must End With Exception Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.ExceptionNamesMustEndWithException`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Type Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.TypeNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Record Field Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.RecordFieldNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Enum Cases Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.EnumCasesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Module Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.ModuleNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Literal Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.LiteralNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Namespace Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.NamespaceNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Member Names Must Be Pascal Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.MemberNamesMustBePascalCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Parameter Must Be Camel Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.ParameterMustBeCamelCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Public Values Pascal Or Camel Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.PublicValuesPascalOrCamelCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
+
+####Non Public Values Camel Case Rule
+
+_Configuration identifier_: `FSharpLint.NameConventions.NonPublicValuesCamelCase`
+
+#####Cause
+
+#####Rationale
+
+#####How To Fix
 
     FSharpLint.SourceLength.MaxLinesInFunction
     FSharpLint.SourceLength.MaxLinesInLambdaFunction
