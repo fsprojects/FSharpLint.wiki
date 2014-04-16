@@ -1,4 +1,9 @@
+###Name Conventions Analyser    
+
+####IdentifiersMustNotContainUnderscores Rules
+
     FSharpLint.NameConventions.IdentifiersMustNotContainUnderscores
+
     FSharpLint.NameConventions.InterfaceNamesMustBeginWithI
     FSharpLint.NameConventions.ExceptionNamesMustEndWithException
     FSharpLint.NameConventions.TypeNamesMustBePascalCase
