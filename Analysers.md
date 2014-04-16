@@ -94,6 +94,8 @@ _Configuration identifier_: `FSharpLint.NameConventions.LiteralNamesMustBePascal
 
 #####How To Fix
 
+***
+
 ####Namespace Names Must Be Pascal Case Rule
 
 _Configuration identifier_: `FSharpLint.NameConventions.NamespaceNamesMustBePascalCase`
