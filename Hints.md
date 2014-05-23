@@ -1,4 +1,4 @@
-Hints are rules that allow an expression "pattern" to be matched and also suggest a refactor for this "pattern" into a simpler expression. For example the expression `not ((x * y) = z)` could be refactored into a simpler `(x * y) <> z`.
+Hints are rules that allow an expression to be matched and also suggest a refactor into a simpler expression. For example the expression `not ((x * y) = z)` could be refactored into a simpler `(x * y) <> z`.
 
 ####A quick walk through of the structure of a hint
 
