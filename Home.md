@@ -45,3 +45,4 @@ For more information on configuration files see [here](https://github.com/duckma
 * [Console Application](https://github.com/duckmatt/FSharpLint/wiki/Console-Application)
 * [Configuration](https://github.com/duckmatt/FSharpLint/wiki/Configuration)
 * [Analysers](https://github.com/duckmatt/FSharpLint/wiki/Analysers)
+* [Hints](https://github.com/duckmatt/FSharpLint/wiki/Hints)
