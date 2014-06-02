@@ -81,15 +81,15 @@ The tool can be run from the command line, as an MSBuild task, or inside of Visu
 
 | Analysers     |
 | ------------- |
-| [FSharpLint.Hints]() |
-| [FSharpLint.NameConventions]() |
-| [FSharpLint.SourceLength]() |
-| [FSharpLint.Typography]() |
-| [FSharpLint.NestedStatements]() |
-| [FSharpLint.NumberOfItems]() |
-| [FSharpLint.FavourIgnoreOverLetWild]() |
-| [FSharpLint.FunctionReimplementation]() |
-| [FSharpLint.XmlDocumentation]() |
+| [FSharpLint.Hints](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.Hints) |
+| [FSharpLint.NameConventions](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.NameConventions) |
+| [FSharpLint.SourceLength](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.SourceLength) |
+| [FSharpLint.Typography](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.Typography) |
+| [FSharpLint.NestedStatements](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.NestedStatements) |
+| [FSharpLint.NumberOfItems](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.NumberOfItems) |
+| [FSharpLint.FavourIgnoreOverLetWild](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.FavourIgnoreOverLetWild) |
+| [FSharpLint.FunctionReimplementation](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.FunctionReimplementation) |
+| [FSharpLint.XmlDocumentation](https://github.com/duckmatt/FSharpLint/wiki/FSharpLint.XmlDocumentation) |
 
 Rules are grouped into sets of rules called analysers, the reason for this is that it allows for easy configuration of multiple related rules. For example turning off all xml documentation rules can be done by turning off just the analyser in the configuration.
 
