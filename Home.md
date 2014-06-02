@@ -1,21 +1,97 @@
-FSharpLint is a lint tool for F#. It can be ran either as a Visual Studio extension or as a console application.
+FSharpLint is a lint tool for F#. It can be ran as a Visual Studio extension, MSBuild task, or as a console application.
 
 > The term [lint] is now applied generically to tools that flag suspicious usage in software written in any computer language - [_Wikipedia_](http://en.wikipedia.org/wiki/Lint_(software))
 
-Using a `.fsproj` (F# project) file the tool will analyse all of the F# implementation files in a project looking for code that breaks a set of rules governing the style of the code. Examples of rules: lambda functions must be less than 6 lines long, class member identifiers must be PascalCase. 
+Using a `.fsproj` (F# project) file the tool will analyse all of the F# implementation files in a project looking for code that breaks a set of rules governing the style of the code. Examples of rules: lambda functions must be less than 6 lines long, class member identifiers must be PascalCase.
+
+####Example Usage of the Tool
+
+The following program:
+
+    type ExampleInterface =
+       abstract member print : unit -> unit
+
+    [<EntryPoint>]
+    let main argv = 
+        let x = List.fold (fun x y -> x + y) 0 [1;2;3]
+        printfn "%d" x
+        0
+
+Run against the lint tool generates the following errors:
+
+    Interface identifiers should begin with the letter I found interface ExampleInterface
+    Error in file Program.fs on line 1 starting at column 5
+    type ExampleInterface =
+         ^
+
+    Expected pascal case identifier but was print
+    Error in file Program.fs on line 2 starting at column 19
+       abstract member print : unit -> unit
+                       ^
+
+    Pointless function redefines op_Addition
+    Error in file Program.fs on line 6 starting at column 23
+        let x = List.fold (fun x y -> x + y) 0 [1;2;3]
+                           ^
+
+After refactoring to the fix the lint errors, we end up with the following program:
+
+    type IExampleInterface =
+       abstract member Print : unit -> unit
+
+    [<EntryPoint>]
+    let main argv = 
+        let x = List.fold (+) 0 [1;2;3]
+        printfn "%d" x
+        0
+
+If we run lint again it will find a new error, it's worth running the tool until it no longer finds any errors:
+
+    List.fold + 0 can be refactored into List.sum
+    Error in file Program.fs on line 6 starting at column 12
+    let x = List.fold (+) 0 [1;2;3]
+            ^
+
+After refactoring we end up with the following program with no lint errors:
+
+    type IExampleInterface =
+       abstract member Print : unit -> unit
+
+    [<EntryPoint>]
+    let main argv = 
+        let x = List.sum [1;2;3]
+        printfn "%d" x
+        0
+
+####Building The Tool
+
+On windows run `build.cmd` and on unix based systems run `build.sh`. These will build the framework and put the console application into the `/bin` directory (the application will be named `fsharplint.exe`), all the tests will be run - all of which should pass. The MSBuild task assembly will have been built and can be found in `/src/FSharpLint.MSBuildIntegration/bin/Release/FSharpLint.MSBuildIntegration.dll`.
+
+To build the Visual Studio 2012 extension you need to first build the tool using the step above, then use MSBuild/Visual Studio to build `FSharpLint.VisualStudio.sln` for release which will give you a `.VSIX` file in `/src/FSharpLint.VisualStudioExtension/bin/Release` - this file is the extension.
 
 ####Running The Tool
 
-The tool can be run from either the command line or inside of Visual Studio 2012. 
+The tool can be run from the command line, as an MSBuild task, or inside of Visual Studio 2012. 
 
 * [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
+* [Using the MSBuild task](https://github.com/duckmatt/FSharpLint/wiki/MSBuild-Task).
 * [Using the Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
 
-Information on building the applications can be found in the project's [README](https://github.com/duckmatt/FSharpLint/blob/master/README.md).
+####Rules
 
-####Analysers and Rules
+| Analysers     |
+| ------------- |
+| [FSharpLint.Hints]() |
+| [FSharpLint.NameConventions]() |
+| [FSharpLint.SourceLength]() |
+| [FSharpLint.Typography]() |
+| [FSharpLint.NestedStatements]() |
+| [FSharpLint.NumberOfItems]() |
+| [FSharpLint.FavourIgnoreOverLetWild]() |
+| [FSharpLint.FunctionReimplementation]() |
+| [FSharpLint.XmlDocumentation]() |
 
-Analysers are essentially a collection of related rules, the reason for the need of collections of related rules rather than just one great set of rules is that it allows for easy configuration of multiple rules. For example turning off any xml documentation rules can be done with a few lines of xml rather than hundreds. A list of analysers and descriptions of their rules can be found [here](https://github.com/duckmatt/FSharpLint/wiki/Analysers).
+Rules are grouped into sets of rules called analysers, the reason for this is that it allows for easy configuration of multiple related rules. For example turning off all xml documentation rules can be done by turning off just the analyser in the configuration.
 
 ####Configuration Files
 
@@ -39,10 +115,21 @@ To override to turn off you'd set enabled to false in your own configuration fil
 
 For more information on configuration files see [here](https://github.com/duckmatt/FSharpLint/wiki/Configuration).
 
-###Wiki Index
+####Running Lint From An Application
 
-* [Visual Studio Extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension)
-* [Console Application](https://github.com/duckmatt/FSharpLint/wiki/Console-Application)
-* [Configuration](https://github.com/duckmatt/FSharpLint/wiki/Configuration)
-* [Analysers](https://github.com/duckmatt/FSharpLint/wiki/Analysers)
-* [Hints](https://github.com/duckmatt/FSharpLint/wiki/Hints)
+The project `src/FSharpLint.Application` contains `ProjectFile.fs` that contains the following function:
+
+    /// <summary>Parses and runs the linter on all the files in a project.</summary>
+    /// <param name="finishEarly">Function that when returns true cancels the parsing of the project, useful for cancellation tokens etc.</param>
+    /// <param name="projectFile">Absolute path to the .fsproj file.</param>
+    /// <param name="progress">Callback that's called at the start and end of parsing each file (or when a file fails to be parsed).</param>
+    /// <param name="errorReceived">Callback that's called when a lint error is detected.</param>
+    let parseProject (
+        finishEarly: System.Func<bool>, 
+        projectFile:string, 
+        progress: System.Action<ParserProgress>, 
+        errorReceived: System.Action<ErrorHandling.Error>)
+
+This function is how all the current tools (MSBuild task, Visual Studio extension, and console application) run the lint tool on a single project. You pass it three functions: `finishEarly` lets you stop the lint tool at any time by returning true, `progress` gets passed information on what file is currently being linted within the project, every time a rule is found to be broken `errorReceived` is passed details on the broken rule.
+
+If you've built the tool, the assembly to reference to access this function will be: `/bin/FSharpLint.Application.dll`
