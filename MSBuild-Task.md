@@ -24,3 +24,7 @@ The following should be in your `.fsproj` file, with the `AssemblyFile` path amm
     <Target Name="AfterBuild">
         <FSharpLintTask Project="$(MSBuildProjectFullPath)" />
     </Target>
+
+#### Example
+
+![Example](http://i.imgur.com/D4c9g1m.png)
