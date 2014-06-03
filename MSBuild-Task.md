@@ -25,6 +25,6 @@ The following should be in your `.fsproj` file, with the `AssemblyFile` path amm
         <FSharpLintTask Project="$(MSBuildProjectFullPath)" />
     </Target>
 
-#### Example
+#### Example In Use
 
-![Example](http://i.imgur.com/D4c9g1m.png)
+![Example of MSBuild task in use](http://i.imgur.com/D4c9g1m.png)
