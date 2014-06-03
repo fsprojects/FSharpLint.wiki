@@ -15,3 +15,10 @@ The task has an optional property `TreatWarningsAsErrors` which will fail the bu
     <Target Name="AfterBuild">
         <FSharpLintTask Project="$(MSBuildProjectFullPath)" TreatWarningsAsErrors="true" />
     </Target>
+
+The following should be in your `.fsproj` file, with the `AssemblyFile` path ammended:
+
+    <UsingTask AssemblyFile="C:\Users\matthewm\Documents\GitHub\FSharpLint\bin\FSharpLint.MSBuildIntegration.dll" TaskName="FSharpLintTask" />
+    <Target Name="AfterBuild">
+        <FSharpLintTask Project="$(MSBuildProjectFullPath)" />
+    </Target>
