@@ -1,3 +1,5 @@
+#### Including The Task In Your Project's Project File
+
 The task must be declared with the `UsingTask` element as follows:
 
     <UsingTask AssemblyFile="C:\Users\matthewm\Documents\GitHub\FSharpLint\bin\FSharpLint.MSBuildIntegration.dll" TaskName="FSharpLintTask" />
