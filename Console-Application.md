@@ -6,5 +6,5 @@
 
 #### Future Improvements
 
-* Optional argument to the FSharp compiler directory needs to be added.
+* Optional argument to the F# compiler directory needs to be added.
 * Optional argument to a config file needs to be added.
