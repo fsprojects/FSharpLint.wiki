@@ -69,7 +69,7 @@ On windows run `build.cmd` and on unix based systems run `build.sh`. These will 
 
 ####Running The Tool
 
-The tool can be run from the command line, as an MSBuild task, or inside of Visual Studio 2012. 
+The tool can be run from the command line, or as an MSBuild task. 
 
 * [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
 * [Using the MSBuild task](https://github.com/duckmatt/FSharpLint/wiki/MSBuild-Task).
