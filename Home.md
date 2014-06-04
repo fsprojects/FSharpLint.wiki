@@ -1,4 +1,4 @@
-FSharpLint is a lint tool for F#. It can be ran as a Visual Studio extension, MSBuild task, or as a console application.
+FSharpLint is a lint tool for F#. It can be ran as a MSBuild task, or as a console application.
 
 > The term [lint] is now applied generically to tools that flag suspicious usage in software written in any computer language - [_Wikipedia_](http://en.wikipedia.org/wiki/Lint_(software))
 
@@ -67,15 +67,12 @@ After refactoring we end up with the following program with no lint errors:
 
 On windows run `build.cmd` and on unix based systems run `build.sh`. These will build the framework and put the console application into the `/bin` directory (the application will be named `fsharplint.exe`), all the tests will be run - all of which should pass. The MSBuild task assembly will have been built and can be found in `/src/FSharpLint.MSBuildIntegration/bin/Release/FSharpLint.MSBuildIntegration.dll`.
 
-To build the Visual Studio 2012 extension you need to first build the tool using the step above, then use MSBuild/Visual Studio to build `FSharpLint.VisualStudio.sln` for release which will give you a `.VSIX` file in `/src/FSharpLint.VisualStudioExtension/bin/Release` - this file is the extension.
-
 ####Running The Tool
 
 The tool can be run from the command line, as an MSBuild task, or inside of Visual Studio 2012. 
 
 * [Using the command line tool](https://github.com/duckmatt/FSharpLint/wiki/Console-Application).
 * [Using the MSBuild task](https://github.com/duckmatt/FSharpLint/wiki/MSBuild-Task).
-* [Using the Visual Studio 2012 extension](https://github.com/duckmatt/FSharpLint/wiki/Visual-Studio-Extension).
 
 ####Rules
 
@@ -130,6 +127,6 @@ The project `src/FSharpLint.Application` contains `ProjectFile.fs` that contains
         progress: System.Action<ParserProgress>, 
         errorReceived: System.Action<ErrorHandling.Error>)
 
-This function is how all the current tools (MSBuild task, Visual Studio extension, and console application) run the lint tool on a single project. You pass it three functions: `finishEarly` lets you stop the lint tool at any time by returning true, `progress` gets passed information on what file is currently being linted within the project, every time a rule is found to be broken `errorReceived` is passed details on the broken rule.
+This function is how all the current tools (MSBuild task and console application) run the lint tool on a single project. You pass it three functions: `finishEarly` lets you stop the lint tool at any time by returning true, `progress` gets passed information on what file is currently being linted within the project, every time a rule is found to be broken `errorReceived` is passed details on the broken rule.
 
 If you've built the tool, the assembly to reference to access this function will be: `/bin/FSharpLint.Application.dll`
