@@ -114,7 +114,7 @@ For more information on configuration files see [here](https://github.com/duckma
 
 ####Running Lint From An Application
 
-The project `src/FSharpLint.Application` contains `ProjectFile.fs` that contains the following function:
+The project `src/FSharpLint.Application` contains `RunLint.fs` that contains the following function:
 
     /// <summary>Parses and runs the linter on all the files in a project.</summary>
     /// <param name="finishEarly">Function that when returns true cancels the parsing of the project, useful for cancellation tokens etc.</param>
