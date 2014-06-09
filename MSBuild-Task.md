@@ -4,7 +4,7 @@ The task must be declared with the `UsingTask` element as follows:
 
     <UsingTask AssemblyFile="C:\Users\matthewm\Documents\GitHub\FSharpLint\bin\FSharpLint.MSBuildIntegration.dll" TaskName="FSharpLintTask" />
 
-The `AssemblyFile` property must be the path to the `FSharpLint.MSBuildIntegration.dll` assembly, this file should have been placed into the `/bin` directory when building the tool.
+The `AssemblyFile` property must be the path to the `FSharpLint.MSBuildIntegration.dll` assembly, this file should have been placed into the `/src/FSharpLint.MSBuildIntegration/bin/Release/` directory when building the tool.
 
 The task has a required property `Project` which must be a path to the project file, use `$(MSBuildProjectFullPath)` for this since it's a reference to the current file which is what we want:
 
