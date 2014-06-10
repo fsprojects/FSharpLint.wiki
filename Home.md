@@ -110,8 +110,6 @@ To override to turn off you'd set enabled to false in your own configuration fil
       </AnalyserSettings>
     </Analyser>
 
-For more information on configuration files see [here](https://github.com/duckmatt/FSharpLint/wiki/Configuration).
-
 ####Running Lint From An Application
 
 The project `src/FSharpLint.Application` contains `RunLint.fs` that contains the following function:
