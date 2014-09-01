@@ -1,1 +1,1 @@
-See [/docs](../docs/Home.md) for documentation of FSharpLint
+See [/docs](../tree/master/docs/Home.md) for documentation of FSharpLint
