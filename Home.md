@@ -1,1 +1,1 @@
-See [/docs](../tree/master/docs/Home.md) for documentation of FSharpLint
+See [pages](http://duckmatt.github.io/FSharpLint/) for documentation of FSharpLint
