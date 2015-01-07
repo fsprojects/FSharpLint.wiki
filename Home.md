@@ -1,1 +1,1 @@
-See [pages](http://duckmatt.github.io/FSharpLint/) for documentation of FSharpLint
+See [pages](http://fsprojects.github.io/FSharpLint/) for documentation of FSharpLint
